@@ -1,0 +1,189 @@
+Initialized native services in: /Users/yourtionguo/.gradle/native
+Initialized jansi services in: /Users/yourtionguo/.gradle/native
+The client will now receive all logging from the daemon (pid: 10061). The daemon log file: /Users/yourtionguo/.gradle/daemon/7.5.1/daemon-10061.out.log
+Starting 2nd build in daemon [uptime: 2 mins 26.39 secs, performance: 100%]
+Using 8 worker leases.
+Now considering [/Users/yourtionguo/codes/open/DMind, /Users/yourtionguo/codes/open/DMind/buildSrc] as hierarchies to watch
+Now considering [/Users/yourtionguo/codes/open/DMind/buildSrc, /Users/yourtionguo/codes/open/DMind] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/Users/yourtionguo/codes/open/DMind/settings.gradle.kts'.
+Skipping generation of dependency accessors for libs as it is up-to-date.
+Projects loaded. Root project using build file '/Users/yourtionguo/codes/open/DMind/build.gradle.kts'.
+Included projects: [root project 'DMind', project ':androidApp', project ':shared']
+
+> Configure project :buildSrc
+Evaluating project ':buildSrc' using build file '/Users/yourtionguo/codes/open/DMind/buildSrc/build.gradle.kts'.
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+file or directory '/Users/yourtionguo/codes/open/DMind/buildSrc/src/main/resources', not found
+file or directory '/Users/yourtionguo/codes/open/DMind/buildSrc/src/main/groovy', not found
+file or directory '/Users/yourtionguo/codes/open/DMind/buildSrc/src/main/kotlin', not found
+Caching disabled for Kotlin DSL accessors for project ':buildSrc' because:
+  Build cache is disabled
+Skipping Kotlin DSL accessors for project ':buildSrc' as it is up-to-date.
+Task name matched 'build'
+Selected primary task 'build' from project :
+Resolve mutations for :buildSrc:compileKotlin (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:compileKotlin (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:compileKotlin UP-TO-DATE
+Caching disabled for task ':buildSrc:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':buildSrc:compileKotlin' as it is up-to-date.
+:buildSrc:compileKotlin (Thread[Execution worker Thread 7,5,main]) completed. Took 0.018 secs.
+Resolve mutations for :buildSrc:compileJava (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:compileJava (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:compileJava NO-SOURCE
+Skipping task ':buildSrc:compileJava' as it has no source files and no previous output files.
+:buildSrc:compileJava (Thread[Execution worker Thread 7,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:compileGroovy (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:compileGroovy (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileGroovy (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:compileGroovy NO-SOURCE
+Skipping task ':buildSrc:compileGroovy' as it has no source files and no previous output files.
+:buildSrc:compileGroovy (Thread[Execution worker Thread 7,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:pluginDescriptors (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:pluginDescriptors (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:pluginDescriptors (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':buildSrc:pluginDescriptors' because:
+  Build cache is disabled
+Skipping task ':buildSrc:pluginDescriptors' as it is up-to-date.
+:buildSrc:pluginDescriptors (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:processResources (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:processResources (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:processResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :buildSrc:processResources NO-SOURCE
+Skipping task ':buildSrc:processResources' as it has no source files and no previous output files.
+:buildSrc:processResources (Thread[Execution worker Thread 3,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:classes (Thread[Execution worker,5,main]) started.
+Resolve mutations for :buildSrc:classes (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+:buildSrc:classes (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:classes UP-TO-DATE
+Skipping task ':buildSrc:classes' as it has no actions.
+:buildSrc:classes (Thread[Execution worker Thread 7,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:inspectClassesForKotlinIC (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:inspectClassesForKotlinIC (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:inspectClassesForKotlinIC (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:inspectClassesForKotlinIC UP-TO-DATE
+Caching disabled for task ':buildSrc:inspectClassesForKotlinIC' because:
+  Build cache is disabled
+Skipping task ':buildSrc:inspectClassesForKotlinIC' as it is up-to-date.
+:buildSrc:inspectClassesForKotlinIC (Thread[Execution worker Thread 7,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:jar (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:jar (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:jar (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :buildSrc:jar UP-TO-DATE
+Caching disabled for task ':buildSrc:jar' because:
+  Build cache is disabled
+Skipping task ':buildSrc:jar' as it is up-to-date.
+:buildSrc:jar (Thread[Execution worker Thread 7,5,main]) completed. Took 0.001 secs.
+Resolve mutations for :buildSrc:assemble (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:assemble (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:assemble (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :buildSrc:assemble UP-TO-DATE
+Skipping task ':buildSrc:assemble' as it has no actions.
+:buildSrc:assemble (Thread[Execution worker Thread 5,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:compileTestKotlin (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :buildSrc:compileTestKotlin (Thread[Execution worker Thread 5,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileTestKotlin (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:compileTestKotlin NO-SOURCE
+Skipping task ':buildSrc:compileTestKotlin' as it has no source files and no previous output files.
+:buildSrc:compileTestKotlin (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:pluginUnderTestMetadata (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :buildSrc:pluginUnderTestMetadata (Thread[Execution worker Thread 5,5,main]) completed. Took 0.0 secs.
+:buildSrc:pluginUnderTestMetadata (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:pluginUnderTestMetadata UP-TO-DATE
+Caching disabled for task ':buildSrc:pluginUnderTestMetadata' because:
+  Build cache is disabled
+Skipping task ':buildSrc:pluginUnderTestMetadata' as it is up-to-date.
+:buildSrc:pluginUnderTestMetadata (Thread[Execution worker Thread 4,5,main]) completed. Took 0.004 secs.
+Resolve mutations for :buildSrc:compileTestJava (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:compileTestJava (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileTestJava (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:compileTestJava NO-SOURCE
+Skipping task ':buildSrc:compileTestJava' as it has no source files and no previous output files.
+:buildSrc:compileTestJava (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:compileTestGroovy (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:compileTestGroovy (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:compileTestGroovy (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:compileTestGroovy NO-SOURCE
+Skipping task ':buildSrc:compileTestGroovy' as it has no source files and no previous output files.
+:buildSrc:compileTestGroovy (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:processTestResources (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:processTestResources (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:processTestResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :buildSrc:processTestResources NO-SOURCE
+Skipping task ':buildSrc:processTestResources' as it has no source files and no previous output files.
+:buildSrc:processTestResources (Thread[Execution worker Thread 3,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:testClasses (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:testClasses (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:testClasses (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :buildSrc:testClasses UP-TO-DATE
+Skipping task ':buildSrc:testClasses' as it has no actions.
+:buildSrc:testClasses (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:test (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:test (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:test (Thread[included builds,5,main]) started.
+
+> Task :buildSrc:test NO-SOURCE
+Skipping task ':buildSrc:test' as it has no source files and no previous output files.
+:buildSrc:test (Thread[included builds,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:validatePlugins (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:validatePlugins (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:validatePlugins (Thread[included builds,5,main]) started.
+producer locations for task group 0 (Thread[Execution worker Thread 4,5,main]) started.
+producer locations for task group 0 (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+
+> Task :buildSrc:validatePlugins UP-TO-DATE
+Caching disabled for task ':buildSrc:validatePlugins' because:
+  Build cache is disabled
+Skipping task ':buildSrc:validatePlugins' as it is up-to-date.
+:buildSrc:validatePlugins (Thread[included builds,5,main]) completed. Took 0.001 secs.
+Resolve mutations for :buildSrc:check (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :buildSrc:check (Thread[Execution worker Thread 4,5,main]) completed. Took 0.0 secs.
+:buildSrc:check (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :buildSrc:check UP-TO-DATE
+Skipping task ':buildSrc:check' as it has no actions.
+:buildSrc:check (Thread[Execution worker Thread 2,5,main]) completed. Took 0.0 secs.
+Resolve mutations for :buildSrc:build (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :buildSrc:build (Thread[Execution worker Thread 3,5,main]) completed. Took 0.0 secs.
+:buildSrc:build (Thread[Execution worker,5,main]) started.
+
+> Task :buildSrc:build UP-TO-DATE
+Skipping task ':buildSrc:build' as it has no actions.
+:buildSrc:build (Thread[Execution worker,5,main]) completed. Took 0.0 secs.
+
+> Configure project :
+Evaluating root project 'DMind' using build file '/Users/yourtionguo/codes/open/DMind/build.gradle.kts'.
+
+> Configure project :androidApp
+Evaluating project ':androidApp' using build file '/Users/yourtionguo/codes/open/DMind/androidApp/build.gradle.kts'.
+Caching disabled for Kotlin DSL plugin accessors for classpath 'b353e32b0eef510d6ab5491d86e98f6d' because:
+  Build cache is disabled
+Skipping Kotlin DSL plugin accessors for classpath 'b353e32b0eef510d6ab5491d86e98f6d' as it is up-to-date.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Kotlin DSL script compilation (Project/TopLevel/stage1) is not up-to-date because:
+  Task has failed previously.
+6 actionable tasks: 6 up-to-date
+Watched directory hierarchies: [/Users/yourtionguo/codes/open/DMind]
