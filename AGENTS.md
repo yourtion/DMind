@@ -87,6 +87,8 @@ Each platform module (iOS/Android/HarmonyOS) implements platform-specific featur
 
 The project uses Kuikly UI framework for cross-platform interfaces and follows KMP best practices with expected/actual patterns for platform-specific functionality.
 
+Use MVI architecture for the shared module. Write tests for the shared module using kotlin test and KMock.
+
 ### Kuikly Integration Details
 
 #### Assets Management
